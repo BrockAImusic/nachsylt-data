@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "dataVersion": "2026-07-24",
- "generatedAt": "2026-07-24T12:43:31Z",
+ "generatedAt": "2026-07-24T13:52:06Z",
  "note": "Bahn: bahn.de-Abfahrtstafeln (Sommerfahrplan 2026). Fähre: frs-syltfaehre.de Fahrplan 2026. Flug: flughafen-sylt.de.",
  "modes": {
   "bahn": {
@@ -4598,7 +4598,1270 @@
      "priceFrom": null
     }
    },
-   "services": [],
+   "services": [
+    {
+     "op": "eurowings",
+     "dir": "toIsland",
+     "line": "EW 9008",
+     "from": "Düsseldorf",
+     "to": "Sylt",
+     "dep": "15:05",
+     "arr": "16:10",
+     "arrExact": true,
+     "weekdays": [
+      5,
+      7
+     ],
+     "validFrom": "2026-07-24",
+     "validTo": "2026-10-23",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toIsland",
+     "line": "EW 9008",
+     "from": "Düsseldorf",
+     "to": "Sylt",
+     "dep": "07:10",
+     "arr": "08:15",
+     "arrExact": true,
+     "weekdays": [
+      6
+     ],
+     "validFrom": "2026-07-25",
+     "validTo": "2026-09-12",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toIsland",
+     "line": "EW 9008",
+     "from": "Düsseldorf",
+     "to": "Sylt",
+     "dep": "07:20",
+     "arr": "08:25",
+     "arrExact": true,
+     "weekdays": [
+      6
+     ],
+     "validFrom": "2026-09-19",
+     "validTo": "2026-10-24",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toIsland",
+     "line": "EW 9008",
+     "from": "Düsseldorf",
+     "to": "Sylt",
+     "dep": "11:05",
+     "arr": "12:10",
+     "arrExact": true,
+     "weekdays": [
+      1
+     ],
+     "validFrom": "2026-07-27",
+     "validTo": "2026-08-31",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toIsland",
+     "line": "EW 9008",
+     "from": "Düsseldorf",
+     "to": "Sylt",
+     "dep": "10:50",
+     "arr": "11:55",
+     "arrExact": true,
+     "weekdays": [
+      1
+     ],
+     "validFrom": "2026-09-07",
+     "validTo": "2026-10-19",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toIsland",
+     "line": "EW 9008",
+     "from": "Düsseldorf",
+     "to": "Sylt",
+     "dep": "09:25",
+     "arr": "10:30",
+     "arrExact": true,
+     "weekdays": [
+      3
+     ],
+     "validFrom": "2026-07-29",
+     "validTo": "2026-08-26",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toIsland",
+     "line": "EW 9008",
+     "from": "Düsseldorf",
+     "to": "Sylt",
+     "dep": "10:45",
+     "arr": "11:50",
+     "arrExact": true,
+     "weekdays": [
+      3
+     ],
+     "validFrom": "2026-09-02",
+     "validTo": "2026-10-21",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toIsland",
+     "line": "EW 9008",
+     "from": "Düsseldorf",
+     "to": "Sylt",
+     "dep": "08:05",
+     "arr": "09:10",
+     "arrExact": true,
+     "weekdays": [
+      4
+     ],
+     "validFrom": "2026-07-30",
+     "validTo": "2026-08-27",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toIsland",
+     "line": "EW 9008",
+     "from": "Düsseldorf",
+     "to": "Sylt",
+     "dep": "07:00",
+     "arr": "08:05",
+     "arrExact": true,
+     "weekdays": [
+      4
+     ],
+     "validFrom": "2026-09-03",
+     "validTo": "2026-09-24",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toIsland",
+     "line": "EW 9008",
+     "from": "Düsseldorf",
+     "to": "Sylt",
+     "dep": "10:45",
+     "arr": "11:50",
+     "arrExact": true,
+     "weekdays": [
+      4
+     ],
+     "validFrom": "2026-10-01",
+     "validTo": "2026-10-22",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toIsland",
+     "line": "EW 9008",
+     "from": "Düsseldorf",
+     "to": "Sylt",
+     "dep": "19:00",
+     "arr": "20:05",
+     "arrExact": true,
+     "weekdays": [
+      7
+     ],
+     "validFrom": "2026-07-26",
+     "validTo": "2026-08-30",
+     "note": "2. Sonntagskurs",
+     "exceptDates": null
+    },
+    {
+     "op": "lufthansa",
+     "dir": "toIsland",
+     "line": "LH 160",
+     "from": "Frankfurt",
+     "to": "Sylt",
+     "dep": "16:30",
+     "arr": "17:45",
+     "arrExact": true,
+     "weekdays": [
+      3,
+      7
+     ],
+     "validFrom": "2026-07-26",
+     "validTo": "2026-10-18",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "lufthansa",
+     "dir": "toIsland",
+     "line": "LH 160",
+     "from": "Frankfurt",
+     "to": "Sylt",
+     "dep": "16:25",
+     "arr": "17:40",
+     "arrExact": true,
+     "weekdays": [
+      5
+     ],
+     "validFrom": "2026-07-24",
+     "validTo": "2026-10-02",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "lufthansa",
+     "dir": "toIsland",
+     "line": "LH 2184",
+     "from": "München",
+     "to": "Sylt",
+     "dep": "18:30",
+     "arr": "19:55",
+     "arrExact": true,
+     "weekdays": [
+      1,
+      5,
+      7
+     ],
+     "validFrom": "2026-07-24",
+     "validTo": "2026-10-18",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "lufthansa",
+     "dir": "toIsland",
+     "line": "LH 2184",
+     "from": "München",
+     "to": "Sylt",
+     "dep": "18:35",
+     "arr": "20:00",
+     "arrExact": true,
+     "weekdays": [
+      3,
+      4
+     ],
+     "validFrom": "2026-07-29",
+     "validTo": "2026-10-01",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "lufthansa",
+     "dir": "toIsland",
+     "line": "LH 2184",
+     "from": "München",
+     "to": "Sylt",
+     "dep": "06:35",
+     "arr": "08:00",
+     "arrExact": true,
+     "weekdays": [
+      6
+     ],
+     "validFrom": "2026-07-25",
+     "validTo": "2026-10-17",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "lufthansa",
+     "dir": "toIsland",
+     "line": "LH 2688",
+     "from": "München",
+     "to": "Sylt",
+     "dep": "18:40",
+     "arr": "20:05",
+     "arrExact": true,
+     "weekdays": [
+      2
+     ],
+     "validFrom": "2026-07-28",
+     "validTo": "2026-09-01",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toIsland",
+     "line": "EW 2140",
+     "from": "Stuttgart",
+     "to": "Sylt",
+     "dep": "11:35",
+     "arr": "13:05",
+     "arrExact": true,
+     "weekdays": [
+      6
+     ],
+     "validFrom": "2026-07-25",
+     "validTo": "2026-09-12",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toIsland",
+     "line": "EW 2140",
+     "from": "Stuttgart",
+     "to": "Sylt",
+     "dep": "08:45",
+     "arr": "10:15",
+     "arrExact": true,
+     "weekdays": [
+      6
+     ],
+     "validFrom": "2026-09-19",
+     "validTo": "2026-10-03",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toIsland",
+     "line": "EW 2140",
+     "from": "Stuttgart",
+     "to": "Sylt",
+     "dep": "11:50",
+     "arr": "13:20",
+     "arrExact": true,
+     "weekdays": [
+      4
+     ],
+     "validFrom": "2026-07-30",
+     "validTo": "2026-08-27",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toIsland",
+     "line": "EW 2140",
+     "from": "Stuttgart",
+     "to": "Sylt",
+     "dep": "10:40",
+     "arr": "12:10",
+     "arrExact": true,
+     "weekdays": [
+      4
+     ],
+     "validFrom": "2026-09-03",
+     "validTo": "2026-09-17",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toIsland",
+     "line": "EW 2140",
+     "from": "Stuttgart",
+     "to": "Sylt",
+     "dep": "12:10",
+     "arr": "13:40",
+     "arrExact": true,
+     "weekdays": [
+      2
+     ],
+     "validFrom": "2026-07-28",
+     "validTo": "2026-09-08",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "franconia",
+     "dir": "toIsland",
+     "line": "XF 2446",
+     "from": "Nürnberg",
+     "to": "Sylt",
+     "dep": "11:00",
+     "arr": "13:15",
+     "arrExact": true,
+     "weekdays": [
+      1,
+      4,
+      5,
+      6,
+      7
+     ],
+     "validFrom": "2026-07-24",
+     "validTo": "2026-10-25",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "swiss",
+     "dir": "toIsland",
+     "line": "LX 1030",
+     "from": "Zürich",
+     "to": "Sylt",
+     "dep": "16:00",
+     "arr": "17:40",
+     "arrExact": true,
+     "weekdays": [
+      1,
+      6
+     ],
+     "validFrom": "2026-07-25",
+     "validTo": "2026-09-19",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "swiss",
+     "dir": "toIsland",
+     "line": "LX 1030",
+     "from": "Zürich",
+     "to": "Sylt",
+     "dep": "16:40",
+     "arr": "18:15",
+     "arrExact": true,
+     "weekdays": [
+      4
+     ],
+     "validFrom": "2026-07-26",
+     "validTo": "2026-10-22",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "swiss",
+     "dir": "toIsland",
+     "line": "LX 1030",
+     "from": "Zürich",
+     "to": "Sylt",
+     "dep": "16:40",
+     "arr": "18:20",
+     "arrExact": true,
+     "weekdays": [
+      7
+     ],
+     "validFrom": "2026-07-26",
+     "validTo": "2026-10-22",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "swiss",
+     "dir": "toIsland",
+     "line": "LX 1030",
+     "from": "Zürich",
+     "to": "Sylt",
+     "dep": "16:50",
+     "arr": "18:30",
+     "arrExact": true,
+     "weekdays": [
+      2
+     ],
+     "validFrom": "2026-07-28",
+     "validTo": "2026-08-18",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "austrian",
+     "dir": "toIsland",
+     "line": "OS 197",
+     "from": "Wien",
+     "to": "Sylt",
+     "dep": "08:00",
+     "arr": "09:45",
+     "arrExact": true,
+     "weekdays": [
+      6
+     ],
+     "validFrom": "2026-07-25",
+     "validTo": "2026-09-12",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "austrian",
+     "dir": "toIsland",
+     "line": "OS 197",
+     "from": "Wien",
+     "to": "Sylt",
+     "dep": "15:15",
+     "arr": "17:00",
+     "arrExact": true,
+     "weekdays": [
+      3
+     ],
+     "validFrom": "2026-07-29",
+     "validTo": "2026-09-02",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "luxair",
+     "dir": "toIsland",
+     "line": "LG 9611",
+     "from": "Luxemburg",
+     "to": "Sylt",
+     "dep": "12:25",
+     "arr": "14:00",
+     "arrExact": true,
+     "weekdays": [
+      6
+     ],
+     "validFrom": "2026-07-25",
+     "validTo": "2026-09-26",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "uniqon",
+     "dir": "toIsland",
+     "line": "AT 107A",
+     "from": "Berlin (BER)",
+     "to": "Sylt",
+     "dep": "09:45",
+     "arr": "10:55",
+     "arrExact": true,
+     "weekdays": [
+      1
+     ],
+     "validFrom": "2026-07-24",
+     "validTo": "2026-10-05",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "uniqon",
+     "dir": "toIsland",
+     "line": "AT 107",
+     "from": "Friedrichshafen",
+     "to": "Sylt",
+     "dep": "07:45",
+     "arr": "10:55",
+     "arrExact": true,
+     "weekdays": [
+      1
+     ],
+     "validFrom": "2026-07-24",
+     "validTo": "2026-10-05",
+     "note": "via Berlin (BER)",
+     "exceptDates": null
+    },
+    {
+     "op": "uniqon",
+     "dir": "toIsland",
+     "line": "AT 403A",
+     "from": "Berlin (BER)",
+     "to": "Sylt",
+     "dep": "15:45",
+     "arr": "16:55",
+     "arrExact": true,
+     "weekdays": [
+      4
+     ],
+     "validFrom": "2026-07-24",
+     "validTo": "2026-10-01",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "uniqon",
+     "dir": "toIsland",
+     "line": "AT 403",
+     "from": "Friedrichshafen",
+     "to": "Sylt",
+     "dep": "13:45",
+     "arr": "16:55",
+     "arrExact": true,
+     "weekdays": [
+      4
+     ],
+     "validFrom": "2026-07-24",
+     "validTo": "2026-10-01",
+     "note": "via Berlin (BER)",
+     "exceptDates": null
+    },
+    {
+     "op": "mannheim",
+     "dir": "toIsland",
+     "line": "JW 500",
+     "from": "Mannheim",
+     "to": "Sylt",
+     "dep": "08:30",
+     "arr": "10:00",
+     "arrExact": true,
+     "weekdays": [
+      6
+     ],
+     "validFrom": "2026-07-25",
+     "validTo": "2026-10-24",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "mannheim",
+     "dir": "toIsland",
+     "line": "JW 500",
+     "from": "Mannheim",
+     "to": "Sylt",
+     "dep": "09:00",
+     "arr": "10:30",
+     "arrExact": true,
+     "weekdays": [
+      3
+     ],
+     "validFrom": "2026-07-29",
+     "validTo": "2026-09-30",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "mannheim",
+     "dir": "toIsland",
+     "line": "JW 502",
+     "from": "Mannheim",
+     "to": "Sylt",
+     "dep": "14:00",
+     "arr": "15:30",
+     "arrExact": true,
+     "weekdays": [
+      7
+     ],
+     "validFrom": "2026-07-26",
+     "validTo": "2026-10-25",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "mannheim",
+     "dir": "toIsland",
+     "line": "JW 242",
+     "from": "Kassel-Calden",
+     "to": "Sylt",
+     "dep": "15:25",
+     "arr": "16:30",
+     "arrExact": true,
+     "weekdays": [
+      6
+     ],
+     "validFrom": "2026-07-25",
+     "validTo": "2026-10-17",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toMainland",
+     "line": "EW 9009",
+     "from": "Sylt",
+     "to": "Düsseldorf",
+     "dep": "16:45",
+     "arr": "17:50",
+     "arrExact": false,
+     "weekdays": [
+      5,
+      7
+     ],
+     "validFrom": "2026-07-24",
+     "validTo": "2026-10-23",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toMainland",
+     "line": "EW 9009",
+     "from": "Sylt",
+     "to": "Düsseldorf",
+     "dep": "09:00",
+     "arr": "10:05",
+     "arrExact": false,
+     "weekdays": [
+      6
+     ],
+     "validFrom": "2026-07-25",
+     "validTo": "2026-10-24",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toMainland",
+     "line": "EW 9009",
+     "from": "Sylt",
+     "to": "Düsseldorf",
+     "dep": "12:45",
+     "arr": "13:50",
+     "arrExact": false,
+     "weekdays": [
+      1
+     ],
+     "validFrom": "2026-07-27",
+     "validTo": "2026-08-31",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toMainland",
+     "line": "EW 9009",
+     "from": "Sylt",
+     "to": "Düsseldorf",
+     "dep": "12:35",
+     "arr": "13:40",
+     "arrExact": false,
+     "weekdays": [
+      1
+     ],
+     "validFrom": "2026-09-07",
+     "validTo": "2026-10-19",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toMainland",
+     "line": "EW 9009",
+     "from": "Sylt",
+     "to": "Düsseldorf",
+     "dep": "11:10",
+     "arr": "12:15",
+     "arrExact": false,
+     "weekdays": [
+      3
+     ],
+     "validFrom": "2026-07-29",
+     "validTo": "2026-08-26",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toMainland",
+     "line": "EW 9009",
+     "from": "Sylt",
+     "to": "Düsseldorf",
+     "dep": "14:00",
+     "arr": "15:05",
+     "arrExact": false,
+     "weekdays": [
+      4
+     ],
+     "validFrom": "2026-07-30",
+     "validTo": "2026-08-27",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toMainland",
+     "line": "EW 9009",
+     "from": "Sylt",
+     "to": "Düsseldorf",
+     "dep": "12:50",
+     "arr": "13:55",
+     "arrExact": false,
+     "weekdays": [
+      4
+     ],
+     "validFrom": "2026-09-03",
+     "validTo": "2026-09-24",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toMainland",
+     "line": "EW 9009",
+     "from": "Sylt",
+     "to": "Düsseldorf",
+     "dep": "12:30",
+     "arr": "13:35",
+     "arrExact": false,
+     "weekdays": [
+      4
+     ],
+     "validFrom": "2026-10-01",
+     "validTo": "2026-10-22",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toMainland",
+     "line": "EW 9009",
+     "from": "Sylt",
+     "to": "Düsseldorf",
+     "dep": "20:50",
+     "arr": "21:55",
+     "arrExact": false,
+     "weekdays": [
+      7
+     ],
+     "validFrom": "2026-07-26",
+     "validTo": "2026-08-30",
+     "note": "2. Sonntagskurs",
+     "exceptDates": null
+    },
+    {
+     "op": "lufthansa",
+     "dir": "toMainland",
+     "line": "LH 161",
+     "from": "Sylt",
+     "to": "Frankfurt",
+     "dep": "18:30",
+     "arr": "19:45",
+     "arrExact": false,
+     "weekdays": [
+      3,
+      7
+     ],
+     "validFrom": "2026-07-26",
+     "validTo": "2026-10-18",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "lufthansa",
+     "dir": "toMainland",
+     "line": "LH 161",
+     "from": "Sylt",
+     "to": "Frankfurt",
+     "dep": "18:25",
+     "arr": "19:40",
+     "arrExact": false,
+     "weekdays": [
+      5
+     ],
+     "validFrom": "2026-07-24",
+     "validTo": "2026-10-02",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "lufthansa",
+     "dir": "toMainland",
+     "line": "LH 2185",
+     "from": "Sylt",
+     "to": "München",
+     "dep": "20:40",
+     "arr": "22:05",
+     "arrExact": false,
+     "weekdays": [
+      1,
+      5,
+      7
+     ],
+     "validFrom": "2026-07-24",
+     "validTo": "2026-10-18",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "lufthansa",
+     "dir": "toMainland",
+     "line": "LH 2185",
+     "from": "Sylt",
+     "to": "München",
+     "dep": "20:45",
+     "arr": "22:10",
+     "arrExact": false,
+     "weekdays": [
+      3,
+      4
+     ],
+     "validFrom": "2026-07-29",
+     "validTo": "2026-10-01",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "lufthansa",
+     "dir": "toMainland",
+     "line": "LH 2185",
+     "from": "Sylt",
+     "to": "München",
+     "dep": "08:45",
+     "arr": "10:10",
+     "arrExact": false,
+     "weekdays": [
+      6
+     ],
+     "validFrom": "2026-07-25",
+     "validTo": "2026-10-17",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "lufthansa",
+     "dir": "toMainland",
+     "line": "LH 2689",
+     "from": "Sylt",
+     "to": "München",
+     "dep": "20:50",
+     "arr": "22:15",
+     "arrExact": false,
+     "weekdays": [
+      2
+     ],
+     "validFrom": "2026-07-28",
+     "validTo": "2026-09-01",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toMainland",
+     "line": "EW 2141",
+     "from": "Sylt",
+     "to": "Stuttgart",
+     "dep": "13:45",
+     "arr": "15:15",
+     "arrExact": false,
+     "weekdays": [
+      6
+     ],
+     "validFrom": "2026-07-25",
+     "validTo": "2026-09-12",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toMainland",
+     "line": "EW 2141",
+     "from": "Sylt",
+     "to": "Stuttgart",
+     "dep": "10:55",
+     "arr": "12:25",
+     "arrExact": false,
+     "weekdays": [
+      6
+     ],
+     "validFrom": "2026-09-19",
+     "validTo": "2026-10-03",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toMainland",
+     "line": "EW 2141",
+     "from": "Sylt",
+     "to": "Stuttgart",
+     "dep": "09:50",
+     "arr": "11:20",
+     "arrExact": false,
+     "weekdays": [
+      4
+     ],
+     "validFrom": "2026-07-30",
+     "validTo": "2026-08-27",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toMainland",
+     "line": "EW 2141",
+     "from": "Sylt",
+     "to": "Stuttgart",
+     "dep": "08:40",
+     "arr": "10:10",
+     "arrExact": false,
+     "weekdays": [
+      4
+     ],
+     "validFrom": "2026-09-03",
+     "validTo": "2026-09-17",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "eurowings",
+     "dir": "toMainland",
+     "line": "EW 2141",
+     "from": "Sylt",
+     "to": "Stuttgart",
+     "dep": "14:20",
+     "arr": "15:50",
+     "arrExact": false,
+     "weekdays": [
+      2
+     ],
+     "validFrom": "2026-07-28",
+     "validTo": "2026-09-08",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "franconia",
+     "dir": "toMainland",
+     "line": "XF 2447",
+     "from": "Sylt",
+     "to": "Nürnberg",
+     "dep": "13:45",
+     "arr": "16:00",
+     "arrExact": false,
+     "weekdays": [
+      1,
+      4,
+      5,
+      6,
+      7
+     ],
+     "validFrom": "2026-07-24",
+     "validTo": "2026-10-25",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "swiss",
+     "dir": "toMainland",
+     "line": "LX 1031",
+     "from": "Sylt",
+     "to": "Zürich",
+     "dep": "18:30",
+     "arr": "20:10",
+     "arrExact": false,
+     "weekdays": [
+      1,
+      6
+     ],
+     "validFrom": "2026-07-25",
+     "validTo": "2026-09-19",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "swiss",
+     "dir": "toMainland",
+     "line": "LX 1031",
+     "from": "Sylt",
+     "to": "Zürich",
+     "dep": "19:10",
+     "arr": "20:50",
+     "arrExact": false,
+     "weekdays": [
+      4,
+      7
+     ],
+     "validFrom": "2026-07-26",
+     "validTo": "2026-10-22",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "swiss",
+     "dir": "toMainland",
+     "line": "LX 1031",
+     "from": "Sylt",
+     "to": "Zürich",
+     "dep": "19:15",
+     "arr": "20:55",
+     "arrExact": false,
+     "weekdays": [
+      2
+     ],
+     "validFrom": "2026-07-28",
+     "validTo": "2026-08-18",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "austrian",
+     "dir": "toMainland",
+     "line": "OS 198",
+     "from": "Sylt",
+     "to": "Wien",
+     "dep": "10:30",
+     "arr": "12:15",
+     "arrExact": false,
+     "weekdays": [
+      6
+     ],
+     "validFrom": "2026-07-25",
+     "validTo": "2026-09-12",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "austrian",
+     "dir": "toMainland",
+     "line": "OS 198",
+     "from": "Sylt",
+     "to": "Wien",
+     "dep": "17:40",
+     "arr": "19:25",
+     "arrExact": false,
+     "weekdays": [
+      3
+     ],
+     "validFrom": "2026-07-29",
+     "validTo": "2026-09-02",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "luxair",
+     "dir": "toMainland",
+     "line": "LG 9612",
+     "from": "Sylt",
+     "to": "Luxemburg",
+     "dep": "14:35",
+     "arr": "16:10",
+     "arrExact": false,
+     "weekdays": [
+      6
+     ],
+     "validFrom": "2026-07-25",
+     "validTo": "2026-09-26",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "uniqon",
+     "dir": "toMainland",
+     "line": "AT 108A",
+     "from": "Sylt",
+     "to": "Berlin (BER)",
+     "dep": "11:15",
+     "arr": "12:15",
+     "arrExact": true,
+     "weekdays": [
+      1
+     ],
+     "validFrom": "2026-07-24",
+     "validTo": "2026-10-05",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "uniqon",
+     "dir": "toMainland",
+     "line": "AT 108",
+     "from": "Sylt",
+     "to": "Friedrichshafen",
+     "dep": "11:15",
+     "arr": "14:30",
+     "arrExact": false,
+     "weekdays": [
+      1
+     ],
+     "validFrom": "2026-07-24",
+     "validTo": "2026-10-05",
+     "note": "via Berlin (BER)",
+     "exceptDates": null
+    },
+    {
+     "op": "uniqon",
+     "dir": "toMainland",
+     "line": "AT 404A",
+     "from": "Sylt",
+     "to": "Berlin (BER)",
+     "dep": "17:15",
+     "arr": "18:15",
+     "arrExact": true,
+     "weekdays": [
+      4
+     ],
+     "validFrom": "2026-07-24",
+     "validTo": "2026-10-05",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "uniqon",
+     "dir": "toMainland",
+     "line": "AT 404",
+     "from": "Sylt",
+     "to": "Friedrichshafen",
+     "dep": "17:15",
+     "arr": "20:30",
+     "arrExact": false,
+     "weekdays": [
+      4
+     ],
+     "validFrom": "2026-07-24",
+     "validTo": "2026-10-05",
+     "note": "via Berlin (BER)",
+     "exceptDates": null
+    },
+    {
+     "op": "mannheim",
+     "dir": "toMainland",
+     "line": "JW 501",
+     "from": "Sylt",
+     "to": "Mannheim",
+     "dep": "17:00",
+     "arr": "18:30",
+     "arrExact": false,
+     "weekdays": [
+      6
+     ],
+     "validFrom": "2026-07-25",
+     "validTo": "2026-10-24",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "mannheim",
+     "dir": "toMainland",
+     "line": "JW 501",
+     "from": "Sylt",
+     "to": "Mannheim",
+     "dep": "11:00",
+     "arr": "12:30",
+     "arrExact": false,
+     "weekdays": [
+      3
+     ],
+     "validFrom": "2026-07-29",
+     "validTo": "2026-09-30",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "mannheim",
+     "dir": "toMainland",
+     "line": "JW 503",
+     "from": "Sylt",
+     "to": "Mannheim",
+     "dep": "16:00",
+     "arr": "17:30",
+     "arrExact": false,
+     "weekdays": [
+      7
+     ],
+     "validFrom": "2026-07-26",
+     "validTo": "2026-10-25",
+     "note": null,
+     "exceptDates": null
+    },
+    {
+     "op": "mannheim",
+     "dir": "toMainland",
+     "line": "JW 243",
+     "from": "Sylt",
+     "to": "Kassel-Calden",
+     "dep": "10:30",
+     "arr": "11:35",
+     "arrExact": false,
+     "weekdays": [
+      6
+     ],
+     "validFrom": "2026-07-25",
+     "validTo": "2026-10-17",
+     "note": null,
+     "exceptDates": null
+    }
+   ],
    "routes": [
     {
      "op": "eurowings",
@@ -4697,8 +5960,13 @@
      "note": null
     }
    ],
-   "coverage": null,
-   "footnote": "Flugzeiten sind stark saisonabhängig – aktuelle Zeiten und Buchung direkt bei der Airline oder im Flugplan des Flughafens Sylt."
+   "coverage": [
+    {
+     "from": "2026-07-24",
+     "to": "2026-10-24"
+    }
+   ],
+   "footnote": "Zeiten = lokale Abflugzeit laut Flugplan (Sommer 2026). Flugpläne ändern sich kurzfristig – verbindlich ist die Anzeige der Airline."
   }
  }
 }
